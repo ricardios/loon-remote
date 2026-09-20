@@ -32,13 +32,16 @@ resource-parser = https://github.com/sub-store-org/Sub-Store/releases/latest/dow
 [Proxy Chain]
 
 [Proxy Group]
-Available = select,手动选择,自建节点,香港,新加坡,日本,台湾,美国,马来西亚,韩国,德国,加拿大,巴西,土耳其,泰国,印度,法国,英国,葡萄牙,冰岛,希腊,阿根廷,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Available.png
+澳大利亚 = url-test,澳大利亚_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Australia.png
+意大利 = url-test,意大利_,interval = 600,tolerance = 20,img-url = https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IT.png
+印尼 = url-test,印尼_,interval = 600,tolerance = 20,img-url = https://iili.io/Kq9rghx.png
+菲律宾 = url-test,菲律宾_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Philippines.png
+柬埔寨 = url-test,柬埔寨_,interval = 600,tolerance = 20,img-url = https://iili.io/Kq9dVOx.png
+越南 = url-test,越南_,interval = 600,tolerance = 20,img-url = https://iili.io/FaTC2yP.png
+Available = select,手动选择,自建节点,香港,新加坡,日本,台湾,美国,马来西亚,韩国,德国,泰国,印度,法国,英国,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Available.png
 手动选择 = select,96252ec2775fded1,3202de63fbd31211,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Back.png
-自建节点 = select,自建_,img-url = https://iili.io/KQX2klV.png
-Telegram = url-test,自建节点,Telegram_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+自建节点 = select,自建_,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Airport.png
 延迟测试最低 = url-test,ALL_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Static.png
-Wikipedia = url-test,Wiki_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/wikipedia.png
-YouTube = url-test,Available,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png
 香港 = url-test,香港_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
 新加坡 = url-test,新加坡_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
 日本 = url-test,日本_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
@@ -46,45 +49,38 @@ YouTube = url-test,Available,interval = 600,tolerance = 20,img-url = https://raw
 美国 = url-test,美国_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
 台湾 = url-test,台湾_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
 德国 = url-test,德国_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Germany.png
-加拿大 = url-test,加拿大_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Canada.png
 英国 = url-test,英国_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_Kingdom.png
 马来西亚 = url-test,马来西亚_,interval = 600,tolerance = 20,img-url = https://iili.io/FaA7mPV.png
-土耳其 = url-test,土耳其_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Turkey.png
-巴西 = url-test,巴西_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Brazil.png
-葡萄牙 = url-test,葡萄牙_,interval = 600,tolerance = 20,img-url = https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/PT.png
 泰国 = url-test,泰国_,interval = 600,tolerance = 20,img-url = https://iili.io/FaA5hmb.png
 法国 = url-test,法国_,interval = 600,tolerance = 20,img-url = https://iili.io/KQXvi12.png
 印度 = url-test,印度_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/India.png
-冰岛 = url-test,冰岛_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rounded_Rectangle/Iceland.png
-希腊 = url-test,希腊_,interval = 600,tolerance = 20,img-url = https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GR.png
-阿根廷 = url-test,阿根廷_,interval = 600,tolerance = 20,img-url = https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/Argentina(2).png
 
 [Remote Filter]
 自建_ = NameRegex,Local,1e7d919158dca683, FilterKey = "(?i)()"
-Telegram_ = NameRegex, FilterKey = "(?i)(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan|新加坡|坡|狮城|SG|Singapore)"
 ALL_ = NameRegex, FilterKey = ".*"
-Wiki_ = NodeSelect
-加拿大_ = NameRegex, FilterKey = "(?i)(加拿大|CA|Canada)"
-冰岛_ = NameRegex, FilterKey = "(?i)(冰岛|ISL|Iceland)"
 法国_ = NameRegex, FilterKey = "(?i)(法国)"
-希腊_ = NameRegex, FilterKey = "(?i)(希腊|GR)"
-葡萄牙_ = NameRegex, FilterKey = "(?i)(葡萄牙|PT)"
 英国_ = NameRegex, FilterKey = "(?i)(英国|UK)"
-巴西_ = NameRegex, FilterKey = "(?i)(巴西)"
 泰国_ = NameRegex, FilterKey = "(?i)(泰国|TH|Thailand)"
-印度_ = NameRegex, FilterKey = "(?i)(印度|IN|India)"
+印度_ = NameRegex,96252ec2775fded1, FilterKey = "(?i)(印度|IN|India)"
 新加坡_ = NameRegex, FilterKey = "(?i)(新加坡|坡|狮城|SG|Singapore)"
 香港_ = NameRegex, FilterKey = "(?i)(港|HK|Hong)"
 台湾_ = NameRegex, FilterKey = "(?i)(台|TW|Tai)"
 日本_ = NameRegex, FilterKey = "(?i)(日本|川日|东京|大阪|泉日|埼玉|沪日|深日|JP|Japan)"
 德国_ = NameRegex, FilterKey = "(?i)(德|DE|Germany|DEU|GER)"
 马来西亚_ = NameRegex, FilterKey = "(?i)(马来西亚|MY|Malaysia)"
+越南_ = NameRegex, FilterKey = "(?i)(越南)"
+意大利_ = NameRegex, FilterKey = "(?i)(意大利)"
+澳大利亚_ = NameRegex, FilterKey = "(?i)(澳大利亚)"
 韩国_ = NameRegex, FilterKey = "(?i)(KR|Korea|KOR|首尔|韩|韓)"
+印尼_ = NameRegex, FilterKey = "(?i)(印尼|印度尼西亚)"
+柬埔寨_ = NameRegex, FilterKey = "(?i)(柬埔寨)"
+菲律宾_ = NameRegex, FilterKey = "(?i)(菲律宾)"
 美国_ = NameRegex, FilterKey = "(?i)(美|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|US|United States)"
-土耳其_ = NameRegex, FilterKey = "(?i)(土耳其|TUR|Turkey|TR)"
-阿根廷_ = NameRegex, FilterKey = "(?i)(阿根廷|Argentina)"
 
 [Rule]
+DOMAIN-KEYWORD,334452.xyz,DIRECT
+DOMAIN-KEYWORD,tanao.vip,DIRECT
+DOMAIN-KEYWORD,ricardio.top,DIRECT
 DOMAIN-KEYWORD,cloudns,Available
 DOMAIN-KEYWORD,tencent,DIRECT
 DOMAIN-KEYWORD,wechat,DIRECT
@@ -129,31 +125,31 @@ https://rule.kelee.one/Loon/Apple.lsr, policy=DIRECT, tag=Apple.lsr, enabled=tru
 https://rule.kelee.one/Loon/AppleMail.lsr, policy=DIRECT, tag=AppleMail.lsr, enabled=true
 https://rule.kelee.one/Loon/AppleID.lsr, policy=DIRECT, tag=AppleID.lsr, enabled=true
 https://rule.kelee.one/Loon/AppStore.lsr, policy=DIRECT, tag=AppStore.lsr, enabled=true
-https://github.com/VirgilClyne/GetSomeFries/blob/main/ruleset/ASN.Telegram.list?raw=true, policy=Telegram, tag=ASN.Telegram.list, enabled=true
+https://github.com/VirgilClyne/GetSomeFries/blob/main/ruleset/ASN.Telegram.list?raw=true, policy=Available, tag=ASN.Telegram.list, enabled=true
 https://rule.kelee.one/Loon/PayPal.lsr, policy=DIRECT, tag=PayPal.lsr, enabled=true
-https://rule.kelee.one/Loon/Reddit.lsr, policy=自建节点, tag=Reddit.lsr, enabled=true
+https://rule.kelee.one/Loon/Reddit.lsr, policy=Available, tag=Reddit.lsr, enabled=true
 https://rule.kelee.one/Loon/Google.lsr, policy=Available, tag=Google.lsr, enabled=false
 https://rule.kelee.one/Loon/GoogleFCM.lsr, policy=Available, tag=GoogleFCM.lsr, enabled=false
 https://rule.kelee.one/Loon/GoogleEarth.lsr, policy=Available, tag=GoogleEarth.lsr, enabled=false
 https://rule.kelee.one/Loon/GoogleDrive.lsr, policy=Available, tag=GoogleDrive.lsr, enabled=false
 https://rule.kelee.one/Loon/GoogleSearch.lsr, policy=Available, tag=GoogleSearch.lsr, enabled=false
-https://rule.kelee.one/Loon/TelegramUS.lsr, policy=美国, tag=TelegramUS.lsr, enabled=true
+https://rule.kelee.one/Loon/TelegramUS.lsr, policy=Available, tag=TelegramUS.lsr, enabled=true
 https://rule.kelee.one/Loon/TelegramSG.lsr, policy=新加坡, tag=TelegramSG.lsr, enabled=true
-https://rule.kelee.one/Loon/TelegramNL.lsr, policy=Telegram, tag=TelegramNL.lsr, enabled=true
-https://rule.kelee.one/Loon/Telegram.lsr, policy=Telegram, tag=Telegram.lsr, enabled=true
+https://rule.kelee.one/Loon/TelegramNL.lsr, policy=Available, tag=TelegramNL.lsr, enabled=true
+https://rule.kelee.one/Loon/Telegram.lsr, policy=Available, tag=Telegram.lsr, enabled=true
 https://rule.kelee.one/Loon/Twitch.lsr, policy=Available, tag=Twitch.lsr, enabled=false
 https://rule.kelee.one/Loon/YouTubeMusic.lsr, policy=Available, tag=YouTubeMusic.lsr, enabled=false
 https://rule.kelee.one/Loon/YouTube.lsr, policy=Available, tag=YouTube.lsr, enabled=false
 https://rule.kelee.one/Loon/GitHub.lsr, policy=Available, tag=GitHub.lsr, enabled=false
-https://rule.kelee.one/Loon/Facebook.lsr, policy=香港, tag=Facebook.lsr, enabled=true
-https://rule.kelee.one/Loon/Instagram.lsr, policy=香港, tag=Instagram.lsr, enabled=true
-https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Loon/Threads/Threads.list?raw=true, policy=香港, tag=Threads.list, enabled=true
+https://rule.kelee.one/Loon/Facebook.lsr, policy=Available, tag=Facebook.lsr, enabled=true
+https://rule.kelee.one/Loon/Instagram.lsr, policy=Available, tag=Instagram.lsr, enabled=true
+https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Loon/Threads/Threads.list?raw=true, policy=Available, tag=Threads.list, enabled=true
 https://rule.kelee.one/Loon/Twitter.lsr, policy=Available, tag=Twitter.lsr, enabled=true
 https://rule.kelee.one/Loon/Mail.lsr, policy=Available, tag=Mail.lsr, enabled=false
 https://rule.kelee.one/Loon/Spotify.lsr, policy=Available, tag=Spotify.lsr, enabled=true
 https://rule.kelee.one/Loon/Wikimedia.lsr, policy=Available, tag=Wikimedia.lsr, enabled=false
-https://rule.kelee.one/Loon/Wikipedia.lsr, policy=Wikipedia, tag=Wikipedia.lsr, enabled=false
-https://rule.kelee.one/Loon/TikTok.lsr, policy=自建节点, tag=TikTok.lsr, enabled=true
+https://rule.kelee.one/Loon/Wikipedia.lsr, policy=Available, tag=Wikipedia.lsr, enabled=false
+https://rule.kelee.one/Loon/TikTok.lsr, policy=Available, tag=TikTok.lsr, enabled=true
 https://github.com/ricardios/loon-remote/blob/main/rules/sr_loon_banlist.lsr?raw=true, policy=Available, tag=sr转loon top500代理, enabled=false
 https://raw.githubusercontent.com/Loon0x00/LoonLiteRules/main/proxy/YouTube.list, policy=Available, tag=YouTube, enabled=false
 https://raw.githubusercontent.com/Loon0x00/LoonLiteRules/main/proxy/Telegram.list, policy=Available, tag=Telegram, enabled=false
@@ -167,6 +163,23 @@ https://raw.githubusercontent.com/Code-Dramatist/Rule_Actions/main/Proxy_Rule/Pr
 [Remote Script]
 [Plugin]
 https://github.com/Biliverse/Enhanced/releases/latest/download/Biliverse.Enhanced.plugin, enabled=true
+https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Taopiaopiao_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/SF-Express_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/SevenCat_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/AutoHome_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/QuarkScanking_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/JDWaimai_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/HantingHotels_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/FenBi_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Dewu_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Damai_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/BaiduWenku_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Pinterest_remove_ads.lpx, enabled=true
+https://kelee.one/Tool/Loon/Lpx/Soul_remove_ads.lpx, enabled=true
+https://raw.githubusercontent.com/ricardios/wloc/main/wloc.lpx, pin=true, enabled=true
 https://subweb.s3.fr-par.scw.cloud/Module/embyUnlocked.plugin, enabled=false
 https://yfamilys.com/plugin/1blocker.plugin, enabled=true
 https://yfamilys.com/plugin/onetodo.plugin, enabled=true
@@ -175,9 +188,9 @@ https://yfamilys.com/plugin/todo.plugin, enabled=true
 https://yfamilys.com/plugin/xxg.plugin, enabled=true
 https://yfamilys.com/plugin/tutu.plugin, enabled=true
 https://yfamilys.com/plugin/Emby.plugin, enabled=true
-https://github.com/ClydeTime/BiliBili/blob/main/modules/BiliBili.Modified.plugin?raw=true, enabled=true
-https://github.com/ClydeTime/BiliBili/blob/main/modules/BiliBili.Series.plugin?raw=true, enabled=true
-https://github.com/BiliUniverse/Global/releases/latest/download/BiliBili.Global.plugin, tag=📺 BiliBili: 🌐 Global, pin=true, enabled=true
+https://github.com/ClydeTime/BiliBili/blob/main/modules/BiliBili.Modified.plugin?raw=true, enabled=false
+https://github.com/ClydeTime/BiliBili/blob/main/modules/BiliBili.Series.plugin?raw=true, enabled=false
+https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plugin, tag=📺 BiliBili: 🌐 Global, pin=true, enabled=true
 https://raw.githubusercontent.com/app2smile/rules/master/plugin/spotify.plugin, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Spotify_remove_ads.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx, policy=Available, pin=true, enabled=true
@@ -194,7 +207,7 @@ https://raw.githubusercontent.com/sooyaaabo/Loon/main/Plugin/iTunes.lpx, enabled
 https://github.com/NSRingo/Siri/releases/latest/download/iRingo.Siri.plugin, enabled=true
 https://github.com/NSRingo/Maps/releases/latest/download/iRingo.Maps.plugin, enabled=true
 https://github.com/NSRingo/LocationService/releases/latest/download/iRingo.LocationService.plugin, enabled=true
-https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.plugin, enabled=false
+https://github.com/NSRingo/WeatherKit/raw/main/modules/iRingo.WeatherKit.Rewrite.lpx, enabled=false
 https://yfamilys.com/plugin/xxbq.plugin, enabled=false
 https://yfamilys.com/plugin/adguard.plugin, enabled=true
 https://yfamilys.com/plugin/soul.plugin, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/soul.png, enabled=false
@@ -276,8 +289,8 @@ https://raw.githubusercontent.com/sooyaaabo/Loon/main/Plugin/Telegram.lpx, polic
 https://kelee.one/Tool/Loon/Lpx/Auto_Join_TF.lpx, enabled=false
 https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx, enabled=false
 https://raw.githubusercontent.com/chengkongyiban/Loon/main/Loon-Gallery/BaiduCloud.plugin, enabled=false
-https://github.com/BiliUniverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin?raw=true, enabled=true
-https://github.com/BiliUniverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, enabled=true
+https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, enabled=true
+https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, enabled=true
 https://kelee.one/Tool/Loon/Lpx/TestFlightRegionUnlock.lpx, policy=Available, enabled=false
 https://kelee.one/Tool/Loon/Lpx/YouTubeSubtitlesTranslation.lpx, enabled=false
 https://raw.githubusercontent.com/sooyaaabo/Loon/main/Plugin/Google.lpx, enabled=false
@@ -287,7 +300,7 @@ https://kelee.one/Tool/Loon/Lpx/Fileball_mount.lpx, enabled=false
 https://kelee.one/Tool/Loon/Lpx/Switch_github_mirror.lpx, enabled=false
 https://kelee.one/Tool/Loon/Lpx/AppleWeatherEnhancer.lpx, enabled=true
 https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, enabled=false
-https://whatshub.top/plugin/adultraplus.plugin, enabled=false
+https://yfamilys.com/plugin/adultraplus.plugin, enabled=false
 https://raw.githubusercontent.com/ricardios/loon-remote/refs/heads/main/plugins/BlockAds.plugin, enabled=false
 https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/blockAds.plugin, enabled=false
 https://raw.githubusercontent.com/app2smile/rules/master/plugin/adsense.plugin, enabled=false
