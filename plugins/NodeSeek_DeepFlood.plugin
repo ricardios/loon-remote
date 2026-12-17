@@ -1,12 +1,11 @@
 # 新语法版本：Loon build 988 及以上
-#!icon=https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://nodeseek.com&size=128
 #!name=NodeSeek & DeepFlood
 #!desc=NodeSeek & DeepFlood 每日签到。登录账号进入个人页面以获取 Cookie，成功后关闭 Cookie 脚本。支持设置签到鸡腿奖励模式，默认为固定 5 个鸡腿。
 #!author=@sooyaaabo
 #!homepage=https://github.com/ricardios/loon-remote
 #!date=2026-11-02 21:00
 #!loon_version=3.5.3(1014)
-#!icon=https://raw.githubusercontent.com/ricardios/loon-remote/main/icon.png
+#!icon=https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://nodeseek.com&size=128
 #!tag=签到,NodeSeek,DeepFlood
 
 [Argument]
@@ -23,16 +22,16 @@ df_cron = input,"0 1 0,8,23 * * *",tag=[DeepFlood]定时参数 Cron,desc=输入 
 df_reward_mode = select,default,default,random,tag=[DeepFlood]奖励模式 Mode,desc=选择签到鸡腿奖励模式
 
 [Script]
-# NodeSeek Cookie 获取 - REQUEST 触发（仅个人主页 /space/用户ID）
+# NodeSeek Cookie 获取 - 仅个人主页 /space/用户ID
 request if ${url} ~= /^https:\/\/[^/]+\.nodeseek\.com\/space\/\d+/i then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.cookie.js") with tag="[NodeSeek]获取 Cookie", enable=${ns_cookie_enable}
 
-# NodeSeek 定时签到 - CRON 触发
+# NodeSeek 定时签到
 cron ${ns_cron} then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.sign.js", {${ns_reward_mode}}) with tag="[NodeSeek]定时签到", enable=${ns_task_enable}
 
-# DeepFlood Cookie 获取 - REQUEST 触发（仅个人主页 /space/用户ID）
+# DeepFlood Cookie 获取 - 仅个人主页 /space/用户ID
 request if ${url} ~= /^https:\/\/[^/]+\.deepflood\.com\/space\/\d+/i then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.cookie.js") with tag="[DeepFlood]获取 Cookie", enable=${df_cookie_enable}
 
-# DeepFlood 定时签到 - CRON 触发
+# DeepFlood 定时签到
 cron ${df_cron} then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.sign.js", {${df_reward_mode}}) with tag="[DeepFlood]定时签到", enable=${df_task_enable}
 
 [Rule]
