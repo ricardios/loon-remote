@@ -2,158 +2,31 @@
   "name": "NodeSeek & DeepFlood",
   "description": "NodeSeek & DeepFlood 每日签到。登录账号进入个人页面以获取 Cookie，成功后关闭 Cookie 脚本。支持设置签到鸡腿奖励模式，默认为固定 5 个鸡腿。",
   "version": "2026-11-02 21:00",
-  "homepage": "https:自建",
-  "author": "自建",
+  "homepage": "https://github.com/ricardios/loon-remote",
+  "author": "@sooyaaabo",
   "minLoonVersion": "3.5.3(1014)",
   "settings": [
-    {
-      "key": "NS_COOKIE_ENABLE",
-      "label": "[NodeSeek]每日签到 Cookie 获取",
-      "type": "switch",
-      "default": false
-    },
-    {
-      "key": "NS_COOKIE_BUTTON",
-      "label": "[NodeSeek]每日签到 Cookie",
-      "type": "button",
-      "action": "trigger_script",
-      "scriptKey": "NS_COOKIE_SCRIPT"
-    },
-    {
-      "key": "NS_TASK_ENABLE",
-      "label": "[NodeSeek]每日签到 Task",
-      "type": "switch",
-      "default": false
-    },
-    {
-      "key": "NS_CRON",
-      "label": "[NodeSeek]定时参数 Cron",
-      "type": "text",
-      "default": "0 1 0,8,23 * * *",
-      "placeholder": "输入 Cron 表达式来定时运行"
-    },
-    {
-      "key": "NS_REWARD_MODE",
-      "label": "[NodeSeek]奖励模式 Mode",
-      "type": "select",
-      "default": "default",
-      "options": [
-        {"label": "固定鸡腿", "value": "default"},
-        {"label": "随机鸡腿", "value": "random"}
-      ]
-    },
-    {
-      "key": "DF_COOKIE_ENABLE",
-      "label": "[DeepFlood]每日签到 Cookie 获取",
-      "type": "switch",
-      "default": false
-    },
-    {
-      "key": "DF_COOKIE_BUTTON",
-      "label": "[DeepFlood]每日签到 Cookie",
-      "type": "button",
-      "action": "trigger_script",
-      "scriptKey": "DF_COOKIE_SCRIPT"
-    },
-    {
-      "key": "DF_TASK_ENABLE",
-      "label": "[DeepFlood]每日签到 Task",
-      "type": "switch",
-      "default": false
-    },
-    {
-      "key": "DF_CRON",
-      "label": "[DeepFlood]定时参数 Cron",
-      "type": "text",
-      "default": "0 1 0,8,23 * * *",
-      "placeholder": "输入 Cron 表达式来定时运行"
-    },
-    {
-      "key": "DF_REWARD_MODE",
-      "label": "[DeepFlood]奖励模式 Mode",
-      "type": "select",
-      "default": "default",
-      "options": [
-        {"label": "固定鸡腿", "value": "default"},
-        {"label": "随机鸡腿", "value": "random"}
-      ]
-    },
-    {
-      "key": "PROXY_POLICY",
-      "label": "代理指向的策略",
-      "type": "policy_select",
-      "default": "PROXY",
-      "description": "插件中 Rule 部分的 PROXY 策略是插件内部的专用策略，需要在此将 PROXY 指向当前配置文件中的策略。"
-    },
-    {
-      "key": "HOSTNAMES",
-      "label": "主机名",
-      "type": "readonly",
-      "default": "www.nodeseek.com, www.deepflood.com"
-    }
+    {"key":"NS_COOKIE_ENABLE","label":"[NodeSeek]每日签到 Cookie 获取","type":"switch","default":false},
+    {"key":"NS_COOKIE_BUTTON","label":"[NodeSeek]每日签到 Cookie","type":"button","action":"trigger_script","scriptKey":"NS_COOKIE_SCRIPT"},
+    {"key":"NS_TASK_ENABLE","label":"[NodeSeek]每日签到 Task","type":"switch","default":false},
+    {"key":"NS_CRON","label":"[NodeSeek]定时参数 Cron","type":"text","default":"0 1 0,8,23 * * *","placeholder":"输入 Cron 表达式来定时运行"},
+    {"key":"NS_REWARD_MODE","label":"[NodeSeek]奖励模式 Mode","type":"select","default":"default","options":[{"label":"固定鸡腿","value":"default"},{"label":"随机鸡腿","value":"random"}]},
+    {"key":"DF_COOKIE_ENABLE","label":"[DeepFlood]每日签到 Cookie 获取","type":"switch","default":false},
+    {"key":"DF_COOKIE_BUTTON","label":"[DeepFlood]每日签到 Cookie","type":"button","action":"trigger_script","scriptKey":"DF_COOKIE_SCRIPT"},
+    {"key":"DF_TASK_ENABLE","label":"[DeepFlood]每日签到 Task","type":"switch","default":false},
+    {"key":"DF_CRON","label":"[DeepFlood]定时参数 Cron","type":"text","default":"0 1 0,8,23 * * *","placeholder":"输入 Cron 表达式来定时运行"},
+    {"key":"DF_REWARD_MODE","label":"[DeepFlood]奖励模式 Mode","type":"select","default":"default","options":[{"label":"固定鸡腿","value":"default"},{"label":"随机鸡腿","value":"random"}]},
+    {"key":"PROXY_POLICY","label":"代理指向的策略","type":"policy_select","default":"PROXY","description":"插件中 Rule 部分的 PROXY 策略是插件内部的专用策略，需要在此将 PROXY 指向当前配置文件中的策略。"},
+    {"key":"HOSTNAMES","label":"主机名","type":"readonly","default":"www.nodeseek.com, www.deepflood.com"}
   ],
   "rules": [
-    {
-      "domain": "nodeseek.com",
-      "type": "DOMAIN-SUFFIX",
-      "policy": "PROXY"
-    },
-    {
-      "domain": "deepflood.com",
-      "type": "DOMAIN-SUFFIX",
-      "policy": "PROXY"
-    }
+    {"domain":"nodeseek.com","type":"DOMAIN-SUFFIX","policy":"PROXY"},
+    {"domain":"deepflood.com","type":"DOMAIN-SUFFIX","policy":"PROXY"}
   ],
   "scripts": [
-    {
-      "key": "NS_COOKIE_SCRIPT",
-      "name": "[NodeSeek]获取 Cookie",
-      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.cookie.js",
-      "trigger": "REQUEST if ($url) ~= /^https:\\/\\/[^/]+\\.nodeseek\\.com\\//",
-      "enabled": false,
-      "settings": {
-        "NS_COOKIE_ENABLE": "NS_COOKIE_ENABLE"
-      }
-    },
-    {
-      "key": "NS_SIGN_SCRIPT",
-      "name": "[NodeSeek]定时签到",
-      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.sign.js",
-      "trigger": "CRON {{NS_CRON}}",
-      "enabled": true,
-      "arguments": {
-        "Mode-NodeSeek": "{{NS_REWARD_MODE}}"
-      },
-      "settings": {
-        "NS_TASK_ENABLE": "NS_TASK_ENABLE",
-        "NS_CRON": "NS_CRON",
-        "NS_REWARD_MODE": "NS_REWARD_MODE"
-      }
-    },
-    {
-      "key": "DF_COOKIE_SCRIPT",
-      "name": "[DeepFlood]获取 Cookie",
-      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.cookie.js",
-      "trigger": "REQUEST if ($url) ~= /^https:\\/\\/[^/]+\\.deepflood\\.com\\//",
-      "enabled": false,
-      "settings": {
-        "DF_COOKIE_ENABLE": "DF_COOKIE_ENABLE"
-      }
-    },
-    {
-      "key": "DF_SIGN_SCRIPT",
-      "name": "[DeepFlood]定时签到",
-      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.sign.js",
-      "trigger": "CRON {{DF_CRON}}",
-      "enabled": true,
-      "arguments": {
-        "Mode-DeepFlood": "{{DF_REWARD_MODE}}"
-      },
-      "settings": {
-        "DF_TASK_ENABLE": "DF_TASK_ENABLE",
-        "DF_CRON": "DF_CRON",
-        "DF_REWARD_MODE": "DF_REWARD_MODE"
-      }
-    }
+    {"key":"NS_COOKIE_SCRIPT","name":"[NodeSeek]获取 Cookie","url":"https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.cookie.js","trigger":"REQUEST if ($url) ~= /^https:\\/\\/[^/]+\\.nodeseek\\.com\\//","enabled":"NS_COOKIE_ENABLE"},
+    {"key":"NS_SIGN_SCRIPT","name":"[NodeSeek]定时签到","url":"https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.sign.js","trigger":"CRON {{NS_CRON}}","enabled":"NS_TASK_ENABLE","arguments":{"Mode-NodeSeek":"{{NS_REWARD_MODE}}"}},
+    {"key":"DF_COOKIE_SCRIPT","name":"[DeepFlood]获取 Cookie","url":"https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.cookie.js","trigger":"REQUEST if ($url) ~= /^https:\\/\\/[^/]+\\.deepflood\\.com\\//","enabled":"DF_COOKIE_ENABLE"},
+    {"key":"DF_SIGN_SCRIPT","name":"[DeepFlood]定时签到","url":"https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.sign.js","trigger":"CRON {{DF_CRON}}","enabled":"DF_TASK_ENABLE","arguments":{"Mode-DeepFlood":"{{DF_REWARD_MODE}}"}}
   ]
 }
