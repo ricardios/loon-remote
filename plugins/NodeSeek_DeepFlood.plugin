@@ -2,8 +2,8 @@
   "name": "NodeSeek & DeepFlood",
   "description": "NodeSeek & DeepFlood 每日签到。登录账号进入个人页面以获取 Cookie，成功后关闭 Cookie 脚本。支持设置签到鸡腿奖励模式，默认为固定 5 个鸡腿。",
   "version": "2026-11-02 21:00",
-  "homepage": "https://loonlab.103516.xyz/Plugin/",
-  "author": "@sooyaaabo",
+  "homepage": "https:自建",
+  "author": "自建",
   "minLoonVersion": "3.5.3(1014)",
   "settings": [
     {
@@ -108,7 +108,7 @@
     {
       "key": "NS_COOKIE_SCRIPT",
       "name": "[NodeSeek]获取 Cookie",
-      "url": "https://loon.103516.xyz/Script/NodeSeek/NodeSeek.cookie.js",
+      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.cookie.js",
       "trigger": "REQUEST if ($url) ~= /^https:\\/\\/[^/]+\\.nodeseek\\.com\\//",
       "enabled": false,
       "settings": {
@@ -118,7 +118,7 @@
     {
       "key": "NS_SIGN_SCRIPT",
       "name": "[NodeSeek]定时签到",
-      "url": "https://loon.103516.xyz/Script/NodeSeek/NodeSeek.sign.js",
+      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.sign.js",
       "trigger": "CRON {{NS_CRON}}",
       "enabled": true,
       "arguments": {
@@ -133,7 +133,7 @@
     {
       "key": "DF_COOKIE_SCRIPT",
       "name": "[DeepFlood]获取 Cookie",
-      "url": "https://loon.103516.xyz/Script/NodeSeek/DeepFlood.cookie.js",
+      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.cookie.js",
       "trigger": "REQUEST if ($url) ~= /^https:\\/\\/[^/]+\\.deepflood\\.com\\//",
       "enabled": false,
       "settings": {
@@ -143,7 +143,7 @@
     {
       "key": "DF_SIGN_SCRIPT",
       "name": "[DeepFlood]定时签到",
-      "url": "https://loon.103516.xyz/Script/NodeSeek/DeepFlood.sign.js",
+      "url": "https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.sign.js",
       "trigger": "CRON {{DF_CRON}}",
       "enabled": true,
       "arguments": {
