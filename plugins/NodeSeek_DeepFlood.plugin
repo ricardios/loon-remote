@@ -10,26 +10,26 @@
 
 [Argument]
 # NodeSeek 设置
-ns_cookie_enable = switch,false,tag=[NodeSeek]每日签到 Cookie 获取,desc=开启后访问 NodeSeek 个人中心自动抓取 Cookie
+ns_cookie_enable = switch,false,tag=[NodeSeek]每日签到 Cookie 获取,desc=开启后访问 NodeSeek 个人主页自动抓取 Cookie
 ns_task_enable = switch,false,tag=[NodeSeek]每日签到 Task,desc=开启 NodeSeek 定时签到
 ns_cron = input,"0 1 0,8,23 * * *",tag=[NodeSeek]定时参数 Cron,desc=输入 Cron 表达式来定时运行（6 字段含秒）
 ns_reward_mode = select,default,default,random,tag=[NodeSeek]奖励模式 Mode,desc=选择签到鸡腿奖励模式
 
 # DeepFlood 设置
-df_cookie_enable = switch,false,tag=[DeepFlood]每日签到 Cookie 获取,desc=开启后访问 DeepFlood 个人中心自动抓取 Cookie
+df_cookie_enable = switch,false,tag=[DeepFlood]每日签到 Cookie 获取,desc=开启后访问 DeepFlood 个人主页自动抓取 Cookie
 df_task_enable = switch,false,tag=[DeepFlood]每日签到 Task,desc=开启 DeepFlood 定时签到
 df_cron = input,"0 1 0,8,23 * * *",tag=[DeepFlood]定时参数 Cron,desc=输入 Cron 表达式来定时运行（6 字段含秒）
 df_reward_mode = select,default,default,random,tag=[DeepFlood]奖励模式 Mode,desc=选择签到鸡腿奖励模式
 
 [Script]
-# NodeSeek Cookie 获取 - REQUEST 触发
-request if ${url} ~= /^https:\/\/[^/]+\.nodeseek\.com\//i then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.cookie.js") with tag="[NodeSeek]获取 Cookie", enable=${ns_cookie_enable}
+# NodeSeek Cookie 获取 - REQUEST 触发（仅个人主页 /space/用户ID）
+request if ${url} ~= /^https:\/\/[^/]+\.nodeseek\.com\/space\/\d+/i then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.cookie.js") with tag="[NodeSeek]获取 Cookie", enable=${ns_cookie_enable}
 
 # NodeSeek 定时签到 - CRON 触发
 cron ${ns_cron} then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/NodeSeek.sign.js", {${ns_reward_mode}}) with tag="[NodeSeek]定时签到", enable=${ns_task_enable}
 
-# DeepFlood Cookie 获取 - REQUEST 触发
-request if ${url} ~= /^https:\/\/[^/]+\.deepflood\.com\//i then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.cookie.js") with tag="[DeepFlood]获取 Cookie", enable=${df_cookie_enable}
+# DeepFlood Cookie 获取 - REQUEST 触发（仅个人主页 /space/用户ID）
+request if ${url} ~= /^https:\/\/[^/]+\.deepflood\.com\/space\/\d+/i then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.cookie.js") with tag="[DeepFlood]获取 Cookie", enable=${df_cookie_enable}
 
 # DeepFlood 定时签到 - CRON 触发
 cron ${df_cron} then script("https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/DeepFlood.sign.js", {${df_reward_mode}}) with tag="[DeepFlood]定时签到", enable=${df_task_enable}
