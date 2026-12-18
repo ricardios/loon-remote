@@ -1,0 +1,25 @@
+#!name=YouTube 自动最高画质
+#!desc=自动协商并使用 YouTube 当前可用的最高画质（SABR 协议）。仅保留画质相关逻辑，不含去广告、推荐过滤、字幕等其它功能。
+#!author=Minis Bot
+#!homepage=https://github.com/ricardios/loon-remote
+#!date=2026-11-02 21:00
+#!icon=https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://youtube.com&size=128
+#!loon_version=3.5.3(1014)
+#!tag=YouTube,画质
+
+[Argument]
+auto_hd = switch,true,tag=自动最高画质,desc=开启后自动请求最高可用画质；关闭后本插件完全不影响播放
+
+[Script]
+http-request ^https?:\/\/[\w-]+\.googlevideo\.com\/videoplayback script-path=https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/yt-hd-request.js,requires-body=true,binary-body-mode=true,timeout=10,enable={auto_hd},tag=YT-Stream-Request
+
+http-request ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback script-path=https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/yt-hd-request.js,requires-body=true,binary-body-mode=true,timeout=10,enable={auto_hd},tag=YT-Init-Request
+
+http-request ^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(player|log_event) script-path=https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/yt-hd-request.js,requires-body=true,binary-body-mode=true,timeout=10,enable={auto_hd},tag=YT-Api-Request
+
+http-response ^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(player|get_watch|navigation\/resolve_url|config|log_event) script-path=https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/yt-hd-response.js,requires-body=true,binary-body-mode=true,timeout=20,enable={auto_hd},tag=YT-Api-Response
+
+http-response ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback script-path=https://raw.githubusercontent.com/ricardios/loon-remote/main/JS/yt-hd-response.js,requires-body=true,binary-body-mode=true,timeout=20,enable={auto_hd},tag=YT-Ump-Response
+
+[MITM]
+hostname = *.googlevideo.com, youtubei.googleapis.com, www.youtube.com, m.youtube.com
